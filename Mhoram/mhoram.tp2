@@ -1,7 +1,7 @@
 BACKUP ~mhoram\backup~
 AUTHOR ~aimainahikari@hotmail.com~
 
-VERSION ~v2.6~
+VERSION ~v2.6.1~
 
 ALWAYS
  ACTION_DEFINE_ARRAY tra_reload BEGIN setup END
