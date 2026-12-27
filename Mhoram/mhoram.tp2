@@ -5,12 +5,14 @@ VERSION ~v2.6~
 
 ALWAYS
  ACTION_DEFINE_ARRAY tra_reload BEGIN setup END
+ ACTION_DEFINE_ARRAY tra_noconvert BEGIN install END
  LAF HANDLE_CHARSETS
  INT_VAR
  infer_charset = 1
  STR_VAR
  tra_path = EVAL ~%MOD_FOLDER%/Languages~
  reload_array = tra_reload
+ noconvert_array = tra_noconvert
  END
  END
 
@@ -34,8 +36,9 @@ LANGUAGE ~Italian~
 	 ~italian~
 	 ~mhoram/Languages/italian/setup.tra~
 
-LANGUAGE ~Schinese~
+LANGUAGE ~Simplified Chinese~
 	 ~schinese~
+	 ~mhoram/Languages/schinese/install.tra~
 	 ~mhoram/Languages/schinese/setup.tra~
 
 BEGIN @0
